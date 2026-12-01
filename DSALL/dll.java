@@ -87,6 +87,7 @@ class DLL{
 }
 public class dll {
     public static void main(String[] args) {
+        System.out.println("LINKED LIST");
         DLL doll = new DLL();
         doll.addatH(23);
         doll.addatH(43);
